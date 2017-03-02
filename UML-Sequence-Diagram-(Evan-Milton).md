@@ -1,1 +1,1 @@
-[url=https://ibb.co/gToqgF][img]https://image.ibb.co/maieaa/Sequence_Diagram_Project_3_page_001.jpg[/img][/url]
+![](https://image.ibb.co/maieaa/Sequence_Diagram_Project_3_page_001.jpg)
