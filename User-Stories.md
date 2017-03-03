@@ -24,14 +24,10 @@ Nicholas Orrell -
 ***
 Trevor Spear -
 
-**CARD:** As a User, I want to have a xxx, because xxx
+**CARD:** As a User, I want to have random placements of computer ships, because it's really dull to play against someone that places their ships at the same place every single time. I would also like it if it will cancel my shot fired if I accidentally fire at the same spot. Also I would like it if the computer didn't fire at the same spot. Additional thing is I want to the game to end when I beat the computer of he beats me. 
 
+**CONVERSATION:** When I place a ship I want the computer to place the same ship. I would like it to prevent me from accidentally clicking on the same spot to fire. The computer needs to fire at a different spot every single time. I want it to tell me that the game has ended with a new screen that tells that I won or the computer did.
 
-
-**CONVERSATION:** (Specifics to the project needs)
-
-
-**CONFIRMATION:** How to ensure this.
+**CONFIRMATION:** I can confirm the placing of computer ships being random and at the same time that the player places a ship through tests. And I can confirm that the game stops by not displaying the board and instead a win statement. I can run test to check if I have fired at a certain spot and if so then cancel the operation.
 
 ***
-
