@@ -37,9 +37,9 @@ Trevor Spear -
 ***
 Amedee Kirkpatrick -
 
-**CARD:**As a user I want to choose between classic and updated depending what I feel like playing
+**CARD:** As a user I want to choose between classic and updated depending what I feel like playing
 
-**CONVERSATION:**When I navigate to the website, I want two clear options to choose between the two gamemodes that are easy to read and confirm. As well, I want to know the difference between the two, as well as the rules for each.
+**CONVERSATION:** When I navigate to the website, I want two clear options to choose between the two gamemodes that are easy to read and confirm. As well, I want to know the difference between the two, as well as the rules for each.
 
-**CONFIRMATION:**I can confirm that I have navigated to the correct game type by the URL reflecting the game type. As well, I can confirm the rules by being able to read them on every page.
+**CONFIRMATION:** I can confirm that I have navigated to the correct game type by the URL reflecting the game type. As well, I can confirm the rules by being able to read them on every page.
 ***
