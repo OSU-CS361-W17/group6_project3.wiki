@@ -18,3 +18,20 @@ Nicholas Orrell -
 **CONVERSATION:** The ship type will have a new sub class of Civilian ships, Clipper(size 3) and Dinghy(size 1), that will replace the Cruiser and Destroyer, and a sub class of Military ships that include the Battleship, Aircraft Carrier, and Submarine. Any single hit on a Civilian ship will immediately sink it. Battleships and Submarines will not be detectable by scan in this mode.
 
 **CONFIRMATION:** We will ensure that the civilian ships sink after 1 hit, and military ships function as before. We will ensure that the scan function doesn't detect stealthy ships, and that other ships are scanned.
+***
+
+
+***
+Trevor Spear -
+
+**CARD:** As a User, I want to have a xxx, because xxx
+
+
+
+**CONVERSATION:** (Specifics to the project needs)
+
+
+**CONFIRMATION:** How to ensure this.
+
+***
+
