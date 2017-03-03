@@ -31,3 +31,13 @@ Trevor Spear -
 **CONFIRMATION:** I can confirm the placing of computer ships being random and at the same time that the player places a ship through tests. And I can confirm that the game stops by not displaying the board and instead a win statement. I can run test to check if I have fired at a certain spot and if so then cancel the operation.
 
 ***
+
+
+
+***
+**CARD:**As a user I want to choose between classic and updated depending what I feel like playing
+
+**CONVERSATION:**When I navigate to the website, I want two clear options to choose between the two gamemodes that are easy to read and confirm. As well, I want to know the difference between the two, as well as the rules for each.
+
+**CONFIRMATION:**I can confirm that I have navigated to the correct game type by the URL reflecting the game type. As well, I can confirm the rules by being able to read them on every page.
+***
