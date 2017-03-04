@@ -1,1 +1,1 @@
-[![ProposedUML.jpg](https://s9.postimg.org/b7bhzi9j3/Proposed_UML.jpg)](https://postimg.org/image/m6wpb3zy3/)
+[![ProposedUML.jpg](https://s21.postimg.org/hcmri3a47/Proposed_UML.jpg)](https://postimg.org/image/sc7ytp0j7/)
