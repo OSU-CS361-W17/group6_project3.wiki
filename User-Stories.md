@@ -13,11 +13,11 @@ Evan Milton -
 ***
 Nicholas Orrell -
 
-**CARD:** As a User, I want to have more ship types and variety because the game is very dull and boring.
+**CARD:** As a User, I want to be able to use the scan feature.
 
-**CONVERSATION:** The ship type will have a new sub class of Civilian ships, Clipper(size 3) and Dinghy(size 1), that will replace the Cruiser and Destroyer, and a sub class of Military ships that include the Battleship, Aircraft Carrier, and Submarine. Any single hit on a Civilian ship will immediately sink it. Battleships and Submarines will not be detectable by scan in this mode.
+**CONVERSATION:** The scan feature, which was not implemented in phase 2, will be fully initialized and expanded upon based on the requirements for phase 3. The scan feature will detect all ships except the stealth ships. The scan feature will have a UI hover with notifications saying if there were ships detected or not.  
 
-**CONFIRMATION:** We will ensure that the civilian ships sink after 1 hit, and military ships function as before. We will ensure that the scan function doesn't detect stealthy ships, and that other ships are scanned.
+**CONFIRMATION:** Will we ensure that the scan feature actually detects all ships except in the stealth ships. We will also ensure that when selecting scan, fire mode won't be activated. We will make sure that information is passed from the back end to the front end so that an alert can be called to determine if there are ships scanned or not. 
 ***
 
 
